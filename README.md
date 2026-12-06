@@ -310,7 +310,7 @@ button:hover {
     }
 ```
 ## OUTPUT:
-
+![alt text](<Screenshot 2026-12-06 150750.png>)
 
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
