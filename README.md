@@ -25,7 +25,7 @@ Validate the HTML and CSS code.
 Publish the website in Localhost.
 
 ## PROGRAM :
-```
+
 index.html
 ```
 <!DOCTYPE html>
@@ -78,6 +78,7 @@ index.html
 </html>
 ```
 script.js
+
 ```
 let expression = "";
 let justCalculated = false;
@@ -190,6 +191,7 @@ document.addEventListener("keydown", function(event) {
 });
 ```
 style.css
+
 ```
 * {
     margin: 0;
@@ -306,7 +308,6 @@ button:hover {
         width: 90%;
         padding: 18px;
     }
-}
 ```
 ## OUTPUT:
 
